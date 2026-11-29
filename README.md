@@ -61,9 +61,9 @@ Blue is the model estimate and orange is the observed close. The Apple plots sho
 
 | Stock | Price-only LSTM | LSTM with news sentiment |
 | --- | --- | --- |
-| Apple | ![Apple closing prices and price-only LSTM estimates](docs/results/aapl-price.png) | ![Apple closing prices and sentiment LSTM estimates](docs/results/aapl-sentiment.png) |
-| Amazon | ![Amazon closing prices and price-only LSTM estimates](docs/results/amzn-price.png) | ![Amazon closing prices and sentiment LSTM estimates](docs/results/amzn-sentiment.png) |
-| Tesla | ![Tesla closing prices and price-only LSTM estimates](docs/results/tsla-price.png) | ![Tesla closing prices and sentiment LSTM estimates](docs/results/tsla-sentiment.png) |
+| Apple | ![Apple closing prices and price-only LSTM estimates](results/aapl-price.png) | ![Apple closing prices and sentiment LSTM estimates](results/aapl-sentiment.png) |
+| Amazon | ![Amazon closing prices and price-only LSTM estimates](results/amzn-price.png) | ![Amazon closing prices and sentiment LSTM estimates](results/amzn-sentiment.png) |
+| Tesla | ![Tesla closing prices and price-only LSTM estimates](results/tsla-price.png) | ![Tesla closing prices and sentiment LSTM estimates](results/tsla-sentiment.png) |
 
 ## Explore the notebooks
 
